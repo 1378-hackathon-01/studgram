@@ -4,7 +4,9 @@ frontend-api-client/
 
 .env
 CLAUDE.md
+AGENTS.md
 /LOCAL.md
 *.docx
 /docs
 .DS_Store
+/demo-credentials.txt
